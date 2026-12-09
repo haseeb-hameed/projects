@@ -1,7 +1,7 @@
 # LaundryGo — Online Laundry Pickup & Delivery System
 
 MCA Mini Project · APJ Abdul Kalam Technological University  
-Submitted by **Muhammed Ajzel**
+Submitted by **Haseeb abdul Hameed**
 
 LaundryGo is a web application that lets customers book washing, ironing and dry-cleaning online, schedule doorstep pickup and delivery, track order status, and lets the shop manage customers, schedules and payments.
 
